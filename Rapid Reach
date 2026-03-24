@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Rapid Reach</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #0a0f2c;
+  color: white;
+}
+header {
+  text-align: center;
+  padding: 50px 20px;
+}
+h1 {
+  font-size: 40px;
+}
+.btn {
+  background: #00c3ff;
+  padding: 12px 25px;
+  color: black;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+.section {
+  padding: 40px 20px;
+  text-align: center;
+}
+.services div {
+  margin: 10px;
+  padding: 15px;
+  border: 1px solid #00c3ff;
+  border-radius: 10px;
+}
+footer {
+  text-align: center;
+  padding: 20px;
+  background: black;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Rapid Reach 🚀</h1>
+  <p>Grow Faster. Reach Smarter.</p>
+  <a class="btn" href="https://wa.me/919939909788">Get Clients Now</a>
+</header>
+
+<div class="section">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div>High-Converting Ads</div>
+    <div>Lead Generation System</div>
+    <div>Content & Video Marketing</div>
+    <div>Brand Growth Strategy</div>
+    <div>Local Business Promotion</div>
+  </div>
+</div>
+
+<div class="section">
+  <h2>Why Choose Us</h2>
+  <p>✔ Fast Results</p>
+  <p>✔ Targeted Marketing</p>
+  <p>✔ Affordable Pricing</p>
+</div>
+
+<div class="section">
+  <h2>Contact Us</h2>
+  <p>📞 9939909788</p>
+  <p>📧 getrapidreach@gmail.com</p>
+</div>
+
+<footer>
+  <p>© 2026 Rapid Reach</p>
+</footer>
+
+</body>
+</html>  
